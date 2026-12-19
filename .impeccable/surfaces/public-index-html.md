@@ -16,4 +16,4 @@ Scope: public/index.html, public/404.html, site.css, site.js, favicon, share ima
 - **FIRST VIEWPORT:** Header, hero headline + intro + Get CoreVideo Pro, large real Pro screenshot at right.
 - **FINISH:** Real screenshots with provenance; no Resonance image until a real capture exists.
 
-Open decisions: publishing wallace.john.w@gmail.com (confirm before merge). Hero screenshot has placeholder preview tiles; swap for a real show capture when one exists.
+Resolved: email publishing confirmed by owner; hero is a real live-show capture (2026-12-19).
