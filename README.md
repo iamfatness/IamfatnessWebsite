@@ -23,10 +23,10 @@ deployment pattern already used by `corevideo.iamfatness.us` and
 public/            Static site (served by the Worker's ASSETS binding)
   index.html       Landing page
   404.html         Custom not-found page
-  assets/site.css  "Run of show" styling: light rundown sheet, on-air red, self-hosted Archivo
-  assets/site.js   Local clock and footer year (CSP allows only same-origin scripts)
+  assets/site.css  CoreVideo-family styling (corevideo.io tokens; self-hosted Space Grotesk + IBM Plex Mono)
+  assets/site.js   Footer year (CSP allows only same-origin scripts)
   assets/img/      Real product screenshots + og.png share image
-  favicon.svg      Rundown-sheet mark
+  favicon.svg      iamfatness mark (sibling of the CoreVideo mark)
   CNAME            iamfatness.us
 site-worker.js     Worker: static assets + security headers + product-path redirects (/pro, /edge, ...) + trailing slash + 404
 og-source.html     Source for public/assets/img/og.png (headless-Chrome screenshot at 1200x630 while serving public/; not deployed)

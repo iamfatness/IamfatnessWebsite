@@ -1,246 +1,82 @@
 ---
 name: iamfatness
-description: The studio's run-of-show sheet; one segment on air, the rest queued with an honest status.
+description: The studio behind CoreVideo. Same visual family as corevideo.io; CoreVideo Pro leads, every other tool listed with an honest status.
 colors:
-  paper: "#f7f8f6"
-  paper-2: "#eceeeb"
-  ink: "#121416"
-  muted: "#474d53"
-  rule-soft: "#c3c8cc"
-  onair: "#c41d16"
-  onair-unlit: "#3b3f43"
-  onair-ink: "#ffffff"
+  bg: "#111620"
+  panel: "#171e2a"
+  surface: "#202a38"
+  field: "#10151f"
+  line: "#354050"
+  text: "#f0f3f6"
+  body: "#cdd5da"
+  muted: "#aebaca"
+  accent: "#9ce6bb"
+  accent-ink: "#12271d"
+  program: "#f4ba66"
+  about: "#253a34"
 typography:
   display:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "clamp(56px, 6.6vw, 96px)"
-    fontWeight: 850
-    lineHeight: 0.86
-    letterSpacing: "-0.02em"
-    fontVariation: "\"wdth\" 62"
-  display-dropped:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "clamp(40px, 6vw, 80px)"
-    fontWeight: 850
-    lineHeight: 0.92
-    letterSpacing: "-0.02em"
-    fontVariation: "\"wdth\" 62"
-  headline:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "30px"
-    fontWeight: 800
+    fontFamily: "Space Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(46px, 5.6vw, 84px)"
+    fontWeight: 620
+    lineHeight: 0.98
+    letterSpacing: "-0.04em"
+  section:
+    fontFamily: "Space Grotesk"
+    fontSize: "clamp(32px, 3.8vw, 52px)"
+    fontWeight: 600
     lineHeight: 1.05
-    letterSpacing: "-0.01em"
-    fontVariation: "\"wdth\" 80"
-  headline-compact:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "27px"
-    fontWeight: 800
-    lineHeight: 1.05
-    letterSpacing: "-0.01em"
-    fontVariation: "\"wdth\" 80"
-  wordmark:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "26px"
-    fontWeight: 800
-    lineHeight: 1
-    letterSpacing: "-0.02em"
-  slate-title:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "19px"
-    fontWeight: 600
-    lineHeight: 1.25
-  lede:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "22px"
-    fontWeight: 600
-    lineHeight: 1.3
-  lede-compact:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "19px"
-    fontWeight: 600
-    lineHeight: 1.3
-  note:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "22px"
-    fontWeight: 500
-    lineHeight: 1.4
-  note-compact:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "19px"
-    fontWeight: 500
-    lineHeight: 1.4
+    letterSpacing: "-0.04em"
   body:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
+    fontFamily: "Space Grotesk"
     fontSize: "17px"
-    fontWeight: 400
-    lineHeight: 1.5
-    fontFeature: "\"tnum\" 1"
-  cue-line:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "16px"
-    fontWeight: 400
-    lineHeight: 1.45
-  cue-line-compact:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "15.5px"
-    fontWeight: 400
-    lineHeight: 1.45
-  field-value:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "16px"
-    fontWeight: 600
-  meta:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "15px"
-    fontWeight: 600
-    fontVariation: "\"wdth\" 75"
-  seg-no:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "15px"
-    fontWeight: 800
-    fontVariation: "\"wdth\" 75"
-  break:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "15px"
-    fontWeight: 700
-    letterSpacing: "0.06em"
-    fontVariation: "\"wdth\" 75"
-  label:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "12px"
-    fontWeight: 700
-    letterSpacing: "0.08em"
-    fontVariation: "\"wdth\" 75"
-  status:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
+    lineHeight: 1.6
+  data:
+    fontFamily: "IBM Plex Mono, ui-monospace, monospace"
     fontSize: "13px"
-    fontWeight: 800
-    lineHeight: 1.2
-    letterSpacing: "0.06em"
-    fontVariation: "\"wdth\" 75"
-  cue:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "14px"
-    fontWeight: 800
-    fontVariation: "\"wdth\" 75"
-  caption:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "13px"
-    fontWeight: 600
-    letterSpacing: "0.04em"
-    fontVariation: "\"wdth\" 75"
-  take:
-    fontFamily: "Archivo, Arial Narrow, Arial, sans-serif"
-    fontSize: "20px"
-    fontWeight: 800
-    letterSpacing: "0.01em"
-    fontVariation: "\"wdth\" 85"
-rounded:
-  none: "0px"
-spacing:
-  gutter: "clamp(16px, 3.4vw, 48px)"
-  col-gap: "20px"
-  row: "18px"
-  on-air-top: "28px"
-  on-air-bottom: "36px"
-  section: "56px"
-components:
-  status-filled:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
-    typography: "{typography.status}"
-    rounded: "{rounded.none}"
-    padding: "5px 9px 4px"
-  status-outline:
-    backgroundColor: "transparent"
-    textColor: "{colors.ink}"
-    typography: "{typography.status}"
-    rounded: "{rounded.none}"
-    padding: "5px 9px 4px"
-  status-dashed:
-    backgroundColor: "transparent"
-    textColor: "{colors.muted}"
-    typography: "{typography.status}"
-    rounded: "{rounded.none}"
-    padding: "5px 9px 4px"
-  status-lit:
-    backgroundColor: "{colors.onair-ink}"
-    textColor: "{colors.onair}"
-    typography: "{typography.status}"
-    rounded: "{rounded.none}"
-    padding: "5px 9px 4px"
-  take:
-    backgroundColor: "{colors.onair-ink}"
-    textColor: "{colors.onair}"
-    typography: "{typography.take}"
-    rounded: "{rounded.none}"
-    padding: "15px 24px 14px"
-    height: "52px"
-  take-hover:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.onair-ink}"
-  take-ink:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
-    typography: "{typography.take}"
-    rounded: "{rounded.none}"
-    padding: "15px 24px 14px"
-    height: "52px"
-  segment-row:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    padding: "18px 0"
-  segment-row-hover:
-    backgroundColor: "{colors.paper-2}"
-  segment-on-air:
-    backgroundColor: "{colors.onair}"
-    textColor: "{colors.onair-ink}"
-    padding: "28px {spacing.gutter} 36px"
-  break-row:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
-    typography: "{typography.break}"
-    padding: "12px {spacing.gutter}"
-  vt-thumb:
-    backgroundColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    width: "168px"
-  vt-empty:
-    backgroundColor: "transparent"
-    textColor: "{colors.muted}"
-    typography: "{typography.label}"
-    width: "168px"
+radius:
+  sm: "6px"
+  md: "9px"
+  lg: "15px"
 ---
 
-# Design System: iamfatness
+# DESIGN.md: iamfatness.us
 
-<!-- impeccable:design-map -->
-Name: iamfatness
-Colors: primary: onair #c41d16; neutral: paper #f7f8f6; primary: onair-unlit #3b3f43; primary: onair-ink #ffffff; neutral: paper-2 #eceeeb; neutral: ink #121416; neutral: muted #474d53 (+1 more in the sidecar)
-Fonts: Archivo (display, display-dropped, headline, headline-compact, wordmark, slate-title, lede, lede-compact, note, note-compact, body, cue-line, cue-line-compact, field-value, meta, seg-no, break, label, status, cue, caption, take)
-Type sizes: display clamp(56px, 6.6vw, 96px), display-dropped clamp(40px, 6vw, 80px), headline 30px, headline-compact 27px, wordmark 26px, slate-title 19px, lede 22px, lede-compact 19px, note 22px (+13 more in the frontmatter)
-Spacing: gutter clamp(16px, 3.4vw, 48px), col-gap 20px, row 18px, on-air-top 28px, on-air-bottom 36px, section 56px
-Radius: none 0px
-North Star: "The Run-of-Show Sheet"
-Rules:
-- The One Lit Row Rule. On-air red fills exactly one row of the sheet, the current flagship segment.
-- The Two Inks Rule. Everything outside the lit row is drawn with Rundown Ink and Pencil Grey on Copier White.
-- The Condensed Means Furniture Rule. Width 75% plus uppercase tracking is reserved for the sheet's own fields: column heads, slate field names, status, cue numbers, BREAK, format notes, captions.
-- The Tabular Figures Rule. The body sets `font-variant-numeric: tabular-nums`; times, versions and segment numbers align in their columns.
-- The Flat Sheet Rule. Off the on-air row nothing casts a shadow.
-Elevation:
-- Monitor drop: 0 18px 40px -18px rgba(0,0,0,.6)
-Don't:
-- Don't add a red link, red hover, red selection or red accent outside the on-air row (the tally dot in the studio mark and favicon is the only exception).
-- Don't put products in cards, tiles or rounded containers; every product is a row on the sheet.
-- Don't add shadows beyond the single monitor drop on the on-air screenshot.
-- Don't introduce a second typeface; vary Archivo's width and weight instead.
-- Don't colour-code status with hues (green for shipping, amber for beta); use the cell types.
-- Don't use gradients, glows or a dark hero.
-Do:
-- Do keep On-Air Red (#c41d16) to the single on-air segment row, its lit status cell and the tally dot in the studio mark and favicon.
-- Do state product status with a typed status cell (filled, outline, dashed, lit) in rundown words.
-- (+6 more)
-Components (17): Status cells, Take (primary action), Segment row, On-air segment (signature), VT cell, BREAK row, Slate, Links and focus, Status Cell: Filled, Status Cell: Outline, Status Cell: Dashed, Status Cell: Lit, Take Button, Take Button: Ink, Segment Row, BREAK Row, VT Cell: Empty
-Full: .impeccable/design-full.md (read a section when you need its detail)
+## Rule one: match corevideo.io
+
+CoreVideo is the main product, so iamfatness.us is drawn in CoreVideo's visual
+family: the same navy ground, mint accent, Space Grotesk and IBM Plex Mono
+(self-hosted, copied from corevideo.io), 9px buttons and 15px panels, and the
+same header and footer anatomy. The token values in `public/assets/site.css`
+mirror `corevideo.io/assets/site-shell.css`; when corevideo.io changes its
+tokens, change these too. Do not invent a separate studio palette.
+
+The only own-brand element is the iamfatness mark: CoreVideo's rounded
+monitor outline with a mint cell and list lines (a show list), so it reads as
+a sibling of the CoreVideo mark without copying it.
+
+## Page structure
+
+1. Sticky header: mark + wordmark, in-page nav (CoreVideo, Other tools, About), outlined "Get CoreVideo Pro".
+2. Hero: "Software for people who run the show.", one-line intro from John, mint primary "Get CoreVideo Pro" + secondary. Right: the real Pro Studio screenshot in a framed panel with a caption bar (mint dot, mono version).
+3. CoreVideo Pro: section head (title left, summary right), four features in a joined 1px-gap grid, mono release line + link to corevideo.io.
+4. CoreVideo family: two screenshot cards (Edge, OBS plugin).
+5. Also from the studio: three text tiles (Trustspan, SwarmScribe, Resonance). No screenshots here on purpose; Resonance has no real capture.
+6. About panel (dark green `about`, as corevideo.io's start panel) with the email as the primary button.
+7. Footer as corevideo.io: wordmark, two link columns, legal line.
+
+## Components
+
+- `.button` / `.button.primary`: 44px min height, 9px radius; primary is mint on `accent-ink`.
+- `.shot`: framed screenshot with caption bar; the only shadow on the page.
+- `.card` (screenshot top, 16:9 cover, top-anchored) and `.tile` (text only). Titles carry a drawn mint chevron that nudges on hover; border turns `accent-line` on hover.
+- `.status` pill: shipping = mint filled dot; beta = amber (`program`) dot; release candidate = hollow dot; prototype / in development = dashed hollow dot.
+- `.data`: IBM Plex Mono, tabular figures, only for versions, dates and platform facts.
+
+## Motion
+
+One moment: the hero screenshot settles in (fade, rise, blur clear, 0.9s ease-out). Hover transitions on cards and buttons only. Reduced motion removes both.
+
+## Honesty rules (from PRODUCT.md)
+
+Release facts only; real screenshots only (never `corevideo-pro-studio.webp` from corevideo-site, which is an AI mockup); Pro is Windows-only; do not lead with "native Zoom".

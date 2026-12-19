@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>iamfatness | CoreVideo Pro and other tools from John Wallace</title>
   <meta name="description" content="iamfatness is John Wallace's one-person software studio: CoreVideo Pro for live Zoom shows, plus CoreVideo Edge, CoreVideo for OBS, Trustspan, SwarmScribe and Resonance.">
-  <meta name="theme-color" content="#f7f8f6">
+  <meta name="theme-color" content="#111620">
   <meta property="og:title" content="iamfatness: software for people who run the show">
   <meta property="og:description" content="CoreVideo Pro for live Zoom shows, and every other tool from John Wallace's one-person studio, with an honest status for each.">
   <meta property="og:type" content="website">
@@ -13,140 +13,153 @@
   <meta property="og:image" content="https://iamfatness.us/assets/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="The iamfatness run of show, with CoreVideo Pro on air.">
+  <meta property="og:image:alt" content="iamfatness: software for people who run the show, with CoreVideo Pro's Studio page.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://iamfatness.us/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/SpaceGrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <script src="/assets/site.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#segments">Skip to the products</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="slate">
-    <a class="slate-show" href="/" aria-label="iamfatness home">
-      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#121416"/><circle cx="9" cy="9" r="4" fill="#c41d16"/><rect x="16" y="7" width="11" height="4" fill="#f7f8f6"/><rect x="5" y="16" width="22" height="3" fill="#f7f8f6"/><rect x="5" y="23" width="22" height="3" fill="#f7f8f6"/></svg>
-      <span>iamfatness</span>
-    </a>
-    <h1 class="slate-title">Software for people who run the show</h1>
-    <dl class="slate-fields">
-      <div><dt>Producer</dt><dd>John Wallace</dd></div>
-      <div><dt>Latest release</dt><dd>Pro 1.5.0 &middot; <time datetime="2026-12-19">19 Dec 2026</time></dd></div>
-      <div class="clock-field"><dt>Local time</dt><dd><time id="clock">--:--:--</time></dd></div>
-      <div><dt>Contact</dt><dd><a href="#producer">Email John</a></dd></div>
-    </dl>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="/" aria-label="iamfatness home">
+        <svg class="mark" viewBox="0 0 32 24" width="28" height="21" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="4" stroke="currentColor" stroke-width="1.6"/><rect x="5" y="5.5" width="6" height="5" rx="1.2" fill="#9ce6bb"/><line x1="14" y1="8" x2="27" y2="8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><line x1="5" y1="13.5" x2="27" y2="13.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".45"/><line x1="5" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".45"/></svg>
+        <span>iamfatness</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#corevideo">CoreVideo</a>
+        <a href="#studio">Other tools</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="site-cta" href="https://corevideo.io/pro/">Get CoreVideo Pro</a>
+    </div>
   </header>
 
-  <main id="segments" class="sheet">
-    <div class="cols" aria-hidden="true">
-      <span>Seg</span><span>Status</span><span>Item</span><span>VT</span><span>Format</span><span>Version</span>
-    </div>
-
-    <section class="seg on-air" aria-labelledby="pro-title">
-      <span class="seg-no">01</span>
-      <span class="status lit">On air</span>
-      <div class="on-air-body">
-        <div class="on-air-copy">
-          <h2 id="pro-title">CoreVideo Pro</h2>
-          <p class="lede">A Windows live-production studio built around Zoom shows.</p>
-          <ol class="cues">
-            <li><span class="cue">01A</span><span><strong>Zoom is the show, not just an input.</strong> The tile wall reflows as guests join, cuts follow whoever is talking, names go straight to lower thirds, and breakouts don&rsquo;t break it.</span></li>
-            <li><span class="cue">01B</span><span><strong>16-channel producer intercom</strong> inside the same Zoom meeting, with <a href="https://corevideo.io/zcomms/">ZComms</a> built in.</span></li>
-            <li><span class="cue">01C</span><span><strong>1080p60 on the GPU,</strong> in broadcast sync. Stream and record at the same time.</span></li>
-            <li><span class="cue">01D</span><span><strong>Every guest recorded on their own,</strong> lined up to the program clock.</span></li>
-          </ol>
-          <p class="sources">Sources: Zoom, NDI, SRT, webcams and capture cards, screen, clips.</p>
-          <div class="on-air-actions">
-            <a class="take" href="https://corevideo.io/pro/">Get CoreVideo Pro</a>
-            <span class="format-note">Windows &middot; version 1.5.0</span>
-          </div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Software for people who run the show.</h1>
+        <p class="lede">I&rsquo;m John Wallace. I build CoreVideo Pro, a Windows live-production studio for Zoom shows, and a handful of other tools, on my own.</p>
+        <div class="actions">
+          <a class="button primary" href="https://corevideo.io/pro/">Get CoreVideo Pro</a>
+          <a class="button" href="#corevideo">See what it does</a>
         </div>
-        <figure class="on-air-shot">
-          <picture>
-            <source media="(max-width: 700px)" srcset="/assets/img/corevideo-pro-studio-960.webp">
-            <img src="/assets/img/corevideo-pro-studio.webp" width="1416" height="840" alt="CoreVideo Pro's Studio page: scenes on the left, Preview and Program monitors in the middle with John Wallace on Program, Zoom participants on the right, and Take, Record and Stream controls along the bottom." fetchpriority="high">
-          </picture>
-          <figcaption>CoreVideo Pro Studio page, real capture.</figcaption>
-        </figure>
+      </div>
+      <figure class="shot hero-shot">
+        <picture>
+          <source media="(max-width: 700px)" srcset="/assets/img/corevideo-pro-studio-960.webp">
+          <img src="/assets/img/corevideo-pro-studio.webp" width="1416" height="840" alt="CoreVideo Pro's Studio page: scenes on the left, Preview and Program monitors in the middle with John Wallace on Program, Zoom participants on the right, and Take, Record and Stream controls along the bottom." fetchpriority="high">
+        </picture>
+        <figcaption><span class="live-dot">CoreVideo Pro Studio page</span><span class="data">v1.5.0 &middot; real capture</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="corevideo" class="section" aria-labelledby="pro-title">
+      <div class="section-head">
+        <h2 id="pro-title">CoreVideo Pro</h2>
+        <p>A Windows live-production studio built around Zoom shows. Sources: Zoom, NDI, SRT, webcams and capture cards, screen, clips.</p>
+      </div>
+      <ul class="features">
+        <li>
+          <h3>Zoom is the show, not just an input</h3>
+          <p>The tile wall reflows as guests join, cuts follow whoever is talking, names go straight to lower thirds, and breakouts don&rsquo;t break it.</p>
+        </li>
+        <li>
+          <h3>Producer intercom built in</h3>
+          <p>16 channels of talkback inside the same Zoom meeting, with <a href="https://corevideo.io/zcomms/">ZComms</a> included.</p>
+        </li>
+        <li>
+          <h3>1080p60 on the GPU</h3>
+          <p>Everything runs in broadcast sync, so you can stream and record at the same time.</p>
+        </li>
+        <li>
+          <h3>Every guest on their own track</h3>
+          <p>Each participant is recorded separately, lined up to the program clock.</p>
+        </li>
+      </ul>
+      <p class="release"><span class="data">CoreVideo Pro 1.5.0 &middot; Windows &middot; released <time datetime="2026-12-19">19 Dec 2026</time></span> <a href="https://corevideo.io/pro/">Download and docs on corevideo.io</a></p>
+
+      <h2 class="sub-head">The rest of the CoreVideo family</h2>
+      <div class="family">
+        <a class="card" href="https://corevideo.io/edge/">
+          <img src="/assets/img/edge-routing.webp" width="720" height="450" alt="CoreVideo Edge Routing screen with demo data: Zoom participants assigned to eight slots." loading="lazy">
+          <div class="card-body">
+            <h3>CoreVideo Edge</h3>
+            <p>A second Windows PC joins the same Zoom meeting on its own account and feeds more guests to Pro over NDI or SRT.</p>
+            <p class="meta"><span class="status beta">Beta</span><span class="data">Windows &middot; 28 Nov build</span></p>
+          </div>
+        </a>
+        <a class="card" href="https://corevideo.io/core-plugin/">
+          <img class="top" src="/assets/img/obs-control-dock.webp" width="480" height="583" alt="The CoreVideo Zoom Control dock inside OBS Studio." loading="lazy">
+          <div class="card-body">
+            <h3>CoreVideo for OBS</h3>
+            <p>A free OBS plugin that brings Zoom participants into OBS Studio as individual video and audio sources.</p>
+            <p class="meta"><span class="status shipping">Shipping</span><span class="data">Free &middot; 0.1.55</span></p>
+          </div>
+        </a>
       </div>
     </section>
 
-    <section class="seg" aria-labelledby="edge-title">
-      <span class="seg-no">02</span>
-      <span class="status outline">Beta</span>
-      <div class="item">
-        <h3 id="edge-title"><a href="https://corevideo.io/edge/">CoreVideo Edge</a></h3>
-        <p>A second Windows PC joins the same Zoom meeting on its own account and feeds more guests to Pro over NDI or SRT.</p>
+    <section id="studio" class="section" aria-labelledby="studio-title">
+      <div class="section-head">
+        <h2 id="studio-title">Also from the studio</h2>
+        <p>Smaller projects outside live video. Each one says plainly how far along it is.</p>
       </div>
-      <img class="vt" src="/assets/img/edge-routing.webp" width="720" height="450" alt="CoreVideo Edge Routing screen with demo data: Zoom participants assigned to eight slots." loading="lazy">
-      <span class="fmt">Windows</span>
-      <span class="ver">28 Nov build</span>
+      <div class="tiles">
+        <a class="tile" href="https://trustspan.app/">
+          <h3>Trustspan</h3>
+          <p>Self-hosted trust observability for critical workflows: see what broke, who should respond, how to fix it, and whether the repair worked.</p>
+          <p class="meta"><span class="status">Release candidate</span><span class="data">2.0 RC 26</span></p>
+        </a>
+        <a class="tile" href="https://swarmscribe.iamfatness.us/">
+          <h3>SwarmScribe</h3>
+          <p>Transcription for recording archives and recorded calls, on hardware you choose. Not available yet.</p>
+          <p class="meta"><span class="status early">In development</span><span class="data">Your servers or PCs</span></p>
+        </a>
+        <a class="tile" href="https://resonance.iamfatness.us/">
+          <h3>Resonance</h3>
+          <p>A DJ-style music player you can try in the browser: two YouTube decks, a crossfader, hot cues and mood-based EQ suggestions.</p>
+          <p class="meta"><span class="status early">Prototype</span><span class="data">Web</span></p>
+        </a>
+      </div>
     </section>
 
-    <section class="seg" aria-labelledby="obs-title">
-      <span class="seg-no">03</span>
-      <span class="status filled">Shipping</span>
-      <div class="item">
-        <h3 id="obs-title"><a href="https://corevideo.io/core-plugin/">CoreVideo for OBS</a></h3>
-        <p>Free OBS plugin that brings Zoom participants into OBS Studio as sources.</p>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">One person, start to finish</h2>
+        <p>I design, build and support everything on this page, and I answer my own email. Questions, a bug, or a show you want to run on CoreVideo Pro? Write to me.</p>
       </div>
-      <img class="vt" src="/assets/img/obs-control-dock.webp" width="480" height="583" alt="The CoreVideo Zoom Control dock inside OBS Studio." loading="lazy">
-      <span class="fmt">OBS plugin &middot; free</span>
-      <span class="ver">0.1.55</span>
-    </section>
-
-    <div class="break" role="separator"><span>Break</span> Also from the studio</div>
-
-    <section class="seg" aria-labelledby="trustspan-title">
-      <span class="seg-no">04</span>
-      <span class="status outline">Release candidate</span>
-      <div class="item">
-        <h3 id="trustspan-title"><a href="https://trustspan.app/">Trustspan</a></h3>
-        <p>Trust observability for critical workflows: see what broke, who should respond, how to fix it, and whether the repair worked.</p>
-      </div>
-      <img class="vt" src="/assets/img/trustspan-dashboard.webp" width="720" height="450" alt="The Trustspan dashboard." loading="lazy">
-      <span class="fmt">Self-hosted service</span>
-      <span class="ver">2.0 RC 26</span>
-    </section>
-
-    <section class="seg" aria-labelledby="swarmscribe-title">
-      <span class="seg-no">05</span>
-      <span class="status dashed">In development</span>
-      <div class="item">
-        <h3 id="swarmscribe-title"><a href="https://swarmscribe.iamfatness.us/">SwarmScribe</a></h3>
-        <p>Transcription for recording archives and recorded calls, on hardware you choose. Not available yet.</p>
-      </div>
-      <img class="vt" src="/assets/img/swarmscribe-console.webp" width="720" height="439" alt="The SwarmScribe fleet console." loading="lazy">
-      <span class="fmt">Your servers or PCs</span>
-      <span class="ver">Not released</span>
-    </section>
-
-    <section class="seg" aria-labelledby="resonance-title">
-      <span class="seg-no">06</span>
-      <span class="status dashed">Prototype</span>
-      <div class="item">
-        <h3 id="resonance-title"><a href="https://resonance.iamfatness.us/">Resonance</a></h3>
-        <p>A DJ-style music player you can try in the browser: two YouTube decks, a crossfader, hot cues and mood-based EQ suggestions.</p>
-      </div>
-      <span class="vt empty">No VT</span>
-      <span class="fmt">Web</span>
-      <span class="ver">Prototype</span>
-    </section>
-
-    <section id="producer" class="notes" aria-labelledby="notes-title">
-      <h2 id="notes-title" class="notes-head">Producer&rsquo;s note</h2>
-      <div class="notes-body">
-        <p>iamfatness is one person: me, John Wallace. I design, build and support everything on this sheet, and I answer my own email.</p>
-        <p>Questions, a bug, or a show you want to run on CoreVideo Pro? Write to me.</p>
-        <a class="mail" href="mailto:wallace.john.w@gmail.com">wallace.john.w@gmail.com</a>
-      </div>
+      <a class="button primary" href="mailto:wallace.john.w@gmail.com">wallace.john.w@gmail.com</a>
     </section>
   </main>
 
-  <footer class="sheet-foot">
-    <p>&copy; <span id="year">2026</span> John Wallace &middot; iamfatness &middot; Page 1 of 1</p>
-    <p>Zoom is a trademark of Zoom Video Communications, Inc. Resonance plays YouTube videos. iamfatness is not affiliated with Zoom, YouTube or Google LLC.</p>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 32 24" width="28" height="21" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="4" stroke="currentColor" stroke-width="1.6"/><rect x="5" y="5.5" width="6" height="5" rx="1.2" fill="#9ce6bb"/><line x1="14" y1="8" x2="27" y2="8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><line x1="5" y1="13.5" x2="27" y2="13.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".45"/><line x1="5" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".45"/></svg>
+        <span>iamfatness</span>
+      </a>
+      <nav class="footer-links" aria-label="CoreVideo">
+        <a href="https://corevideo.io/pro/">CoreVideo Pro</a>
+        <a href="https://corevideo.io/edge/">CoreVideo Edge</a>
+        <a href="https://corevideo.io/core-plugin/">CoreVideo for OBS</a>
+        <a href="https://corevideo.io/zcomms/">ZComms</a>
+      </nav>
+      <nav class="footer-links" aria-label="Other tools">
+        <a href="https://trustspan.app/">Trustspan</a>
+        <a href="https://swarmscribe.iamfatness.us/">SwarmScribe</a>
+        <a href="https://resonance.iamfatness.us/">Resonance</a>
+        <a href="mailto:wallace.john.w@gmail.com">Email John</a>
+      </nav>
+      <div class="site-footer-end">
+        <p>&copy; <span id="year">2026</span> John Wallace &middot; iamfatness</p>
+        <p>Zoom is a trademark of Zoom Video Communications, Inc. Resonance plays YouTube videos. iamfatness is not affiliated with Zoom, YouTube or Google LLC.</p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
