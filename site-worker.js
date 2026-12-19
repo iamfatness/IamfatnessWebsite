@@ -4,11 +4,33 @@
 
 const SECURITY_HEADERS = {
   "content-security-policy":
-    "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; script-src 'self'; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
   "referrer-policy": "strict-origin-when-cross-origin",
   "x-content-type-options": "nosniff",
   "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
 };
+
+// Guessable product paths send visitors to the product's own site instead of the 404 page.
+const PRODUCT_REDIRECTS = {
+  "/pro": "https://corevideo.io/pro/",
+  "/corevideo": "https://corevideo.io/pro/",
+  "/corevideo-pro": "https://corevideo.io/pro/",
+  "/edge": "https://corevideo.io/edge/",
+  "/corevideo-edge": "https://corevideo.io/edge/",
+  "/obs": "https://corevideo.io/core-plugin/",
+  "/plugin": "https://corevideo.io/core-plugin/",
+  "/zcomms": "https://corevideo.io/zcomms/",
+  "/trustspan": "https://trustspan.app/",
+  "/swarmscribe": "https://swarmscribe.iamfatness.us/",
+  "/resonance": "https://resonance.iamfatness.us/",
+  "/contact": "/#producer",
+};
+
+function productRedirect(url) {
+  const key = url.pathname.toLowerCase().replace(/\/+$/, "");
+  const target = PRODUCT_REDIRECTS[key];
+  return target ? Response.redirect(new URL(target, url).toString(), 302) : null;
+}
 
 function withHeaders(response) {
   const headers = new Headers(response.headers);
@@ -35,6 +57,11 @@ export default {
     let response = await env.ASSETS.fetch(request);
     if (response.status !== 404) {
       return withHeaders(response);
+    }
+
+    const redirect = productRedirect(url);
+    if (redirect) {
+      return redirect;
     }
 
     // Redirect extension-less paths to their trailing-slash form.

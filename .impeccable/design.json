@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T17:14:52.000Z",
+  "title": "Design System: iamfatness",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Copier White",
+        "canonical": "oklch(97.8% 0.003 128)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262726",
+          "#454544",
+          "#656665",
+          "#898988",
+          "#adaead",
+          "#d0d1d0",
+          "#eeeeee"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Hover Grey",
+        "canonical": "oklch(94.7% 0.005 134)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262725",
+          "#444544",
+          "#656764",
+          "#888a87",
+          "#adaeac",
+          "#d0d1d0",
+          "#eeefed"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Rundown Ink",
+        "canonical": "oklch(19.0% 0.005 248)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#252728",
+          "#434547",
+          "#646669",
+          "#87898c",
+          "#acaeb0",
+          "#cfd1d3",
+          "#edeef0"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "oklch(41.7% 0.013 248)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#24272a",
+          "#41464a",
+          "#61676d",
+          "#848a90",
+          "#aaaeb3",
+          "#ced1d5",
+          "#eceff2"
+        ]
+      },
+      "rule-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "canonical": "oklch(83.0% 0.008 241)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#252728",
+          "#424548",
+          "#62676a",
+          "#868a8d",
+          "#abaeb1",
+          "#cfd1d3",
+          "#edeff0"
+        ]
+      },
+      "onair": {
+        "role": "primary",
+        "displayName": "On-Air Red",
+        "canonical": "oklch(52.6% 0.200 28)",
+        "tonalRamp": [
+          "#240000",
+          "#510000",
+          "#840b08",
+          "#ba2119",
+          "#e05546",
+          "#fa897a",
+          "#ffb6a9",
+          "#ffdbd0"
+        ]
+      },
+      "onair-unlit": {
+        "role": "primary",
+        "displayName": "Unlit Graphite",
+        "canonical": "oklch(36.5% 0.009 248)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#252729",
+          "#424548",
+          "#62676b",
+          "#868a8e",
+          "#abaeb2",
+          "#cfd1d4",
+          "#edeff1"
+        ]
+      },
+      "onair-ink": {
+        "role": "primary",
+        "displayName": "Tally White",
+        "canonical": "oklch(100.0% 0.000 89)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "On-air product name only (clamp 56px to 96px)."
+      },
+      "display-dropped": {
+        "displayName": "Display Dropped",
+        "purpose": "The 404 row title."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Queued segment titles."
+      },
+      "headline-compact": {
+        "displayName": "Headline Compact",
+        "purpose": "Queued segment titles under 860px."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "\"iamfatness\" in the slate."
+      },
+      "slate-title": {
+        "displayName": "Slate Title",
+        "purpose": "The plain one-line title in the slate; no label above it."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "One-line value under the on-air name."
+      },
+      "lede-compact": {
+        "displayName": "Lede Compact",
+        "purpose": "The lede under 420px."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "The producer's note."
+      },
+      "note-compact": {
+        "displayName": "Note Compact",
+        "purpose": "The producer's note under 860px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and all running text."
+      },
+      "cue-line": {
+        "displayName": "Cue Line",
+        "purpose": "Cue text in the on-air row."
+      },
+      "cue-line-compact": {
+        "displayName": "Cue Line Compact",
+        "purpose": "Cue text under 420px."
+      },
+      "field-value": {
+        "displayName": "Field Value",
+        "purpose": "Slate field values."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Format and Version cells, the sources line."
+      },
+      "seg-no": {
+        "displayName": "Seg No",
+        "purpose": "Segment numbers."
+      },
+      "break": {
+        "displayName": "Break",
+        "purpose": "The BREAK row; uppercase."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Column heads, slate field names, \"No VT\"; uppercase."
+      },
+      "status": {
+        "displayName": "Status",
+        "purpose": "Status cells; uppercase."
+      },
+      "cue": {
+        "displayName": "Cue",
+        "purpose": "Cue numbers (01A to 01D); Version cell on phones."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "The on-air screenshot caption."
+      },
+      "take": {
+        "displayName": "Take",
+        "purpose": "The primary action."
+      }
+    },
+    "shadows": [
+      {
+        "name": "monitor-drop",
+        "value": "0 18px 40px -18px rgba(0,0,0,.6)",
+        "purpose": "The real product screenshot inside the on-air row only; the one shadow on the sheet."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-on-air",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Easing for the go-on-air and tally animations."
+      },
+      {
+        "name": "go-on-air",
+        "value": "900ms cubic-bezier(.16,1,.3,1) 150ms both; background onair-unlit to onair",
+        "purpose": "Segment 01 field fades up from unlit graphite to red on load."
+      },
+      {
+        "name": "tally",
+        "value": "500ms cubic-bezier(.16,1,.3,1) 800ms both; ground transparent to onair-ink, text onair-ink to onair",
+        "purpose": "The ON AIR cell lights last."
+      },
+      {
+        "name": "take-transition",
+        "value": "background 160ms, color 160ms",
+        "purpose": "Take button hover swap."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition: none",
+        "purpose": "prefers-reduced-motion shows the on-air row already lit."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1180px"
+      },
+      {
+        "name": "tablet",
+        "value": "860px"
+      },
+      {
+        "name": "phone",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Status Cell: Filled",
+      "kind": "chip",
+      "refersTo": "status-filled",
+      "description": "Shipping products.",
+      "html": "<span class=\"ds-status ds-status-filled\">Shipping</span>",
+      "css": ".ds-status{display:inline-block;padding:5px 9px 4px;font-size:13px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;line-height:1.2;font-stretch:75%;border:2px solid var(--ink,#121416);font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;} .ds-status-filled{background:var(--ink,#121416);color:var(--paper,#f7f8f6);}"
+    },
+    {
+      "name": "Status Cell: Outline",
+      "kind": "chip",
+      "refersTo": "status-outline",
+      "description": "Beta and release-candidate products.",
+      "html": "<span class=\"ds-status ds-status-outline\">Beta</span>",
+      "css": ".ds-status{display:inline-block;padding:5px 9px 4px;font-size:13px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;line-height:1.2;font-stretch:75%;border:2px solid var(--ink,#121416);font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;} .ds-status-outline{background:transparent;color:var(--ink,#121416);}"
+    },
+    {
+      "name": "Status Cell: Dashed",
+      "kind": "chip",
+      "refersTo": "status-dashed",
+      "description": "In development, prototype, dropped.",
+      "html": "<span class=\"ds-status ds-status-dashed\">In development</span>",
+      "css": ".ds-status{display:inline-block;padding:5px 9px 4px;font-size:13px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;line-height:1.2;font-stretch:75%;border:2px solid var(--ink,#121416);font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;} .ds-status-dashed{background:transparent;border-style:dashed;border-color:var(--muted,#474d53);color:var(--muted,#474d53);}"
+    },
+    {
+      "name": "Status Cell: Lit",
+      "kind": "chip",
+      "refersTo": "status-lit",
+      "description": "On air; the segment 01 row only, shown on its red field.",
+      "html": "<div class=\"ds-lit-wrap\"><span class=\"ds-status ds-status-lit\">On air</span></div>",
+      "css": ".ds-lit-wrap{background:var(--onair,#c41d16);padding:16px;} .ds-status{display:inline-block;padding:5px 9px 4px;font-size:13px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;line-height:1.2;font-stretch:75%;border:2px solid var(--ink,#121416);font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;} .ds-status-lit{background:var(--onair-ink,#fff);color:var(--onair,#c41d16);border-color:var(--onair-ink,#fff);}"
+    },
+    {
+      "name": "Take Button",
+      "kind": "button",
+      "refersTo": "take",
+      "description": "The one primary action, inside the on-air row.",
+      "html": "<div class=\"ds-take-wrap\"><a class=\"ds-take\" href=\"#\">Get CoreVideo Pro</a></div>",
+      "css": ".ds-take-wrap{background:var(--onair,#c41d16);padding:24px;} .ds-take{display:inline-block;font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;background:var(--onair-ink,#fff);color:var(--onair,#c41d16);padding:15px 24px 14px;min-height:52px;box-sizing:border-box;font-size:20px;font-weight:800;font-stretch:85%;letter-spacing:0.01em;text-decoration:none;border:2px solid var(--onair-ink,#fff);border-radius:0;transition:background 160ms,color 160ms;} .ds-take:hover,.ds-take:active{background:var(--ink,#121416);color:var(--onair-ink,#fff);border-color:var(--ink,#121416);} .ds-take:focus-visible{outline:3px solid var(--onair-ink,#fff);outline-offset:3px;}"
+    },
+    {
+      "name": "Take Button: Ink",
+      "kind": "button",
+      "refersTo": "take-ink",
+      "description": "Primary action on paper (404); hover underlines, never turns red.",
+      "html": "<a class=\"ds-take-ink\" href=\"#\">Back to the run of show</a>",
+      "css": ".ds-take-ink{display:inline-block;font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;background:var(--ink,#121416);color:var(--paper,#f7f8f6);padding:15px 24px 14px;min-height:52px;box-sizing:border-box;font-size:20px;font-weight:800;font-stretch:85%;letter-spacing:0.01em;text-decoration:none;border:2px solid var(--ink,#121416);border-radius:0;} .ds-take-ink:hover,.ds-take-ink:active{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px;} .ds-take-ink:focus-visible{outline:3px solid var(--ink,#121416);outline-offset:3px;}"
+    },
+    {
+      "name": "Segment Row",
+      "kind": "card",
+      "refersTo": "segment-row",
+      "description": "A queued product on the sheet; the title is underlined at rest and the whole row is the link target.",
+      "html": "<section class=\"ds-seg\"><span class=\"ds-seg-no\">03</span><span class=\"ds-status ds-status-filled\">Shipping</span><div class=\"ds-item\"><h3><a href=\"#\">CoreVideo for OBS</a></h3><p>Free OBS plugin that brings Zoom participants into OBS Studio as sources.</p></div><span class=\"ds-fmt\">OBS plugin &middot; free</span><span class=\"ds-fmt\">0.1.55</span></section>",
+      "css": ".ds-seg{font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;position:relative;display:grid;grid-template-columns:48px 140px minmax(0,1fr) 120px 80px;column-gap:20px;align-items:start;padding:18px 0;border-bottom:1px solid var(--ink,#121416);background:var(--paper,#f7f8f6);color:var(--ink,#121416);font-size:17px;line-height:1.5;font-variant-numeric:tabular-nums;} .ds-seg:hover{background:var(--paper-2,#eceeeb);} .ds-seg:has(a:focus-visible){outline:3px solid var(--ink,#121416);outline-offset:2px;} .ds-seg-no{font-size:15px;font-weight:800;font-stretch:75%;padding-top:4px;} .ds-status{display:inline-block;padding:5px 9px 4px;font-size:13px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;line-height:1.2;font-stretch:75%;border:2px solid var(--ink,#121416);font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;justify-self:start;} .ds-status-filled{background:var(--ink,#121416);color:var(--paper,#f7f8f6);} .ds-item h3{margin:0 0 4px;font-size:30px;font-weight:800;font-stretch:80%;line-height:1.05;letter-spacing:-0.01em;} .ds-item h3 a{color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;} .ds-item h3 a::after{content:\"\";position:absolute;inset:0;} .ds-seg:hover h3 a,.ds-item h3 a:focus-visible,.ds-item h3 a:active{text-decoration:underline;text-decoration-thickness:3px;outline:none;} .ds-item p{margin:0;color:var(--muted,#474d53);} .ds-fmt{font-size:15px;font-weight:600;font-stretch:75%;padding-top:4px;}"
+    },
+    {
+      "name": "BREAK Row",
+      "kind": "custom",
+      "refersTo": "break-row",
+      "description": "Full-bleed ink band dividing segment groups.",
+      "html": "<div class=\"ds-break\" role=\"separator\"><span>Break</span> Also from the studio</div>",
+      "css": ".ds-break{font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;background:var(--ink,#121416);color:var(--paper,#f7f8f6);padding:12px 24px;font-size:15px;font-weight:700;font-stretch:75%;letter-spacing:0.06em;text-transform:uppercase;} .ds-break span{display:inline-block;margin-right:14px;padding:2px 8px;border:2px solid var(--paper,#f7f8f6);}"
+    },
+    {
+      "name": "VT Cell: Empty",
+      "kind": "custom",
+      "refersTo": "vt-empty",
+      "description": "Placeholder when no real product capture exists.",
+      "html": "<span class=\"ds-vt-empty\">No VT</span>",
+      "css": ".ds-vt-empty{font-family:\"Archivo\",\"Arial Narrow\",Arial,sans-serif;display:grid;place-items:center;width:168px;aspect-ratio:16/10;border:2px dashed var(--rule-soft,#c3c8cc);background:transparent;color:var(--muted,#474d53);font-size:12px;font-weight:700;font-stretch:75%;letter-spacing:0.08em;text-transform:uppercase;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Run-of-Show Sheet",
+    "overview": "The page is a producer's rundown for the studio, printed on cool copier-white and ruled in near-black ink. A slate band at the top carries the studio wordmark, a plain one-line title, and the producer, latest release, local time and contact fields. A column-head rule follows (Seg, Status, Item, VT, Format, Version), then one row per product. Exactly one row is on air: segment 01 is a full-bleed red field holding CoreVideo Pro, its cue lines, a real screenshot and the one primary action. Every other row is queued below it in plain ink, labelled with the vocabulary a producer would use (Shipping, Beta, Release candidate, In development, Prototype).\n\nThe sheet is a working document, not a marketing surface. Hierarchy comes from rule weight, condensed type width and one lit colour, never from gradients, glow, cards or soft panels. Density stays high and honest: each row tells the reader what the product is, whether it ships, what it runs on and which version is current. The sheet rejects the dark glowing SaaS hero and the row of equal feature cards.\n\nOn load the segment 01 row goes on air: the field fades up from unlit graphite to red, and the ON AIR cell lights last. With reduced motion the row is simply lit.",
+    "keyCharacteristics": [
+      "Cool off-white paper, near-black ink, one committed red that belongs to the on-air row.",
+      "Archivo variable throughout, with width (62% to 85%) doing the work other systems give to a second family.",
+      "Tabular figures everywhere: times, segment numbers, versions.",
+      "Square corners and ink rules in three weights; no cards, no radius.",
+      "Status is a typed cell (filled, outlined, dashed, lit), not a coloured pill.",
+      "Rundown furniture is native: slate fields, column heads, cue numbers, BREAK rows, \"No VT\" placeholders."
+    ],
+    "rules": [
+      {
+        "name": "The One Lit Row Rule",
+        "body": "On-air red fills exactly one row of the sheet, the current flagship segment. Queued rows, the BREAK row, the producer's note and the slate's text never carry it; the one standing exception is the tally dot in the 32px studio mark and the favicon, drawn in the same On-Air Red (#c41d16). If a second element on a surface wants red, it is a second on-air segment, and there is only one.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Inks Rule",
+        "body": "Everything outside the lit row is drawn with Rundown Ink and Pencil Grey on Copier White. Emphasis off-air comes from rule weight, type width and the filled status cell, never from a new hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Condensed Means Furniture Rule",
+        "body": "Width 75% plus uppercase tracking is reserved for the sheet's own fields: column heads, slate field names, status, cue numbers, BREAK, format notes, captions. Prose stays at normal width and sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "The body sets `font-variant-numeric: tabular-nums`; times, versions and segment numbers align in their columns. Never switch to proportional figures for a number on the sheet.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Off the on-air row nothing casts a shadow. Separation is a rule line or a background swap (Hover Grey, Rundown Ink BREAK row), never a lift.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep On-Air Red (#c41d16) to the single on-air segment row, its lit status cell and the tally dot in the studio mark and favicon.",
+      "**Do** state product status with a typed status cell (filled, outline, dashed, lit) in rundown words.",
+      "**Do** set sheet furniture (column heads, field names, status, cues) in Archivo at width 75%, uppercase, 0.06em to 0.08em tracking.",
+      "**Do** separate content with ink rules at their fixed weights (4px boundary, 2px structure, 1px segment).",
+      "**Do** keep every corner square (0px).",
+      "**Do** keep tabular figures on for every time, version and segment number.",
+      "**Do** show only real product captures in VT cells; when none exists, use the dashed \"No VT\" cell.",
+      "**Do** honour reduced motion by showing the on-air row already lit."
+    ],
+    "donts": [
+      "**Don't** add a red link, red hover, red selection or red accent outside the on-air row (the tally dot in the studio mark and favicon is the only exception).",
+      "**Don't** put products in cards, tiles or rounded containers; every product is a row on the sheet.",
+      "**Don't** add shadows beyond the single monitor drop on the on-air screenshot.",
+      "**Don't** introduce a second typeface; vary Archivo's width and weight instead.",
+      "**Don't** colour-code status with hues (green for shipping, amber for beta); use the cell types.",
+      "**Don't** use gradients, glows or a dark hero."
+    ]
+  }
+}

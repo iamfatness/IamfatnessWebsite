@@ -3,99 +3,150 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>iamfatness | Independent tools for live production and music</title>
-  <meta name="description" content="iamfatness builds independent, local-first tools for creators: CoreVideo for broadcast-grade live Zoom production, and Resonance, a DJ-style music player and EQ workbench.">
-  <meta name="theme-color" content="#070914">
-  <meta property="og:title" content="iamfatness">
-  <meta property="og:description" content="Independent, local-first tools for live production and music.">
+  <title>iamfatness | CoreVideo Pro and other tools from John Wallace</title>
+  <meta name="description" content="iamfatness is John Wallace's one-person software studio: CoreVideo Pro for live Zoom shows, plus CoreVideo Edge, CoreVideo for OBS, Trustspan, SwarmScribe and Resonance.">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta property="og:title" content="iamfatness: software for people who run the show">
+  <meta property="og:description" content="CoreVideo Pro for live Zoom shows, and every other tool from John Wallace's one-person studio, with an honest status for each.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://iamfatness.us/">
+  <meta property="og:image" content="https://iamfatness.us/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The iamfatness run of show, with CoreVideo Pro on air.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://iamfatness.us/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>iamfatness</span></a>
-    <nav>
-      <a href="#products">Products</a>
-      <a href="https://corevideo.iamfatness.us/">CoreVideo</a>
-      <a href="https://resonance.iamfatness.us/">Resonance</a>
-      <a href="https://swarmscribe.iamfatness.us/">SwarmScribe</a>
-    </nav>
+  <a class="skip" href="#segments">Skip to the products</a>
+
+  <header class="slate">
+    <a class="slate-show" href="/" aria-label="iamfatness home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#121416"/><circle cx="9" cy="9" r="4" fill="#c41d16"/><rect x="16" y="7" width="11" height="4" fill="#f7f8f6"/><rect x="5" y="16" width="22" height="3" fill="#f7f8f6"/><rect x="5" y="23" width="22" height="3" fill="#f7f8f6"/></svg>
+      <span>iamfatness</span>
+    </a>
+    <h1 class="slate-title">Software for people who run the show</h1>
+    <dl class="slate-fields">
+      <div><dt>Producer</dt><dd>John Wallace</dd></div>
+      <div><dt>Latest release</dt><dd>Pro 1.5.0 &middot; <time datetime="2026-12-19">19 Dec 2026</time></dd></div>
+      <div class="clock-field"><dt>Local time</dt><dd><time id="clock">--:--:--</time></dd></div>
+      <div><dt>Contact</dt><dd><a href="#producer">Email John</a></dd></div>
+    </dl>
   </header>
 
-  <main class="content">
-    <section class="hero">
-      <p class="eyebrow">Independent software studio</p>
-      <h1>Production-grade tools for live shows and music.</h1>
-      <p class="lede">
-        We build focused software that gives producers and creators full control
-        of their live shows and sound &mdash; broadcast quality, dependable under
-        pressure, and running entirely on your own machine so your clients' work
-        never leaves the room.
-      </p>
-      <div class="hero-actions">
-        <a class="button primary" href="#products">Explore the products</a>
+  <main id="segments" class="sheet">
+    <div class="cols" aria-hidden="true">
+      <span>Seg</span><span>Status</span><span>Item</span><span>VT</span><span>Format</span><span>Version</span>
+    </div>
+
+    <section class="seg on-air" aria-labelledby="pro-title">
+      <span class="seg-no">01</span>
+      <span class="status lit">On air</span>
+      <div class="on-air-body">
+        <div class="on-air-copy">
+          <h2 id="pro-title">CoreVideo Pro</h2>
+          <p class="lede">A Windows live-production studio built around Zoom shows.</p>
+          <ol class="cues">
+            <li><span class="cue">01A</span><span><strong>Zoom is the show, not just an input.</strong> The tile wall reflows as guests join, cuts follow whoever is talking, names go straight to lower thirds, and breakouts don&rsquo;t break it.</span></li>
+            <li><span class="cue">01B</span><span><strong>16-channel producer intercom</strong> inside the same Zoom meeting, with <a href="https://corevideo.io/zcomms/">ZComms</a> built in.</span></li>
+            <li><span class="cue">01C</span><span><strong>1080p60 on the GPU,</strong> in broadcast sync. Stream and record at the same time.</span></li>
+            <li><span class="cue">01D</span><span><strong>Every guest recorded on their own,</strong> lined up to the program clock.</span></li>
+          </ol>
+          <p class="sources">Sources: Zoom, NDI, SRT, webcams and capture cards, screen, clips.</p>
+          <div class="on-air-actions">
+            <a class="take" href="https://corevideo.io/pro/">Get CoreVideo Pro</a>
+            <span class="format-note">Windows &middot; version 1.5.0</span>
+          </div>
+        </div>
+        <figure class="on-air-shot">
+          <picture>
+            <source media="(max-width: 700px)" srcset="/assets/img/corevideo-pro-studio-960.webp">
+            <img src="/assets/img/corevideo-pro-studio.webp" width="1416" height="840" alt="CoreVideo Pro's Studio page: scenes on the left, Preview and Program monitors in the middle with John Wallace on Program, Zoom participants on the right, and Take, Record and Stream controls along the bottom." fetchpriority="high">
+          </picture>
+          <figcaption>CoreVideo Pro Studio page, real capture.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section id="products" class="products" aria-label="Products">
-      <article class="product-card">
-        <span class="product-tag">Live video production</span>
-        <h2>CoreVideo</h2>
-        <p>
-          A complete Zoom-native production stack. <strong>CoreVideo Pro</strong> is
-          the premium standalone studio &mdash; multi-scene production, AI
-          auto-direction, smart audio, on-brand graphics, ISO recording, and
-          multi-destination streaming in one cross-platform app. The free
-          <strong>CoreVideo</strong> OBS plugin brings the same clean Zoom participant
-          capture to teams already working in OBS. Everything runs on the operator's
-          machine, so your clients' content never touches a third-party cloud.
-        </p>
-        <div class="product-actions">
-          <a class="button primary" href="https://corevideo.iamfatness.us/pro/">Explore CoreVideo Pro</a>
-          <a class="button" href="https://corevideo.iamfatness.us/core-plugin/">Free OBS plugin</a>
-        </div>
-      </article>
+    <section class="seg" aria-labelledby="edge-title">
+      <span class="seg-no">02</span>
+      <span class="status outline">Beta</span>
+      <div class="item">
+        <h3 id="edge-title"><a href="https://corevideo.io/edge/">CoreVideo Edge</a></h3>
+        <p>A second Windows PC joins the same Zoom meeting on its own account and feeds more guests to Pro over NDI or SRT.</p>
+      </div>
+      <img class="vt" src="/assets/img/edge-routing.webp" width="720" height="450" alt="CoreVideo Edge Routing screen with demo data: Zoom participants assigned to eight slots." loading="lazy">
+      <span class="fmt">Windows</span>
+      <span class="ver">28 Nov build</span>
+    </section>
 
-      <article class="product-card">
-        <span class="product-tag">Music &amp; DJ tooling</span>
-        <h2>Resonance</h2>
-        <p>
-          A fast, tactile way to build and perform sets. Resonance gives DJs and
-          music teams mood-driven track guidance, hot cues, a responsive
-          crossfader, and real per-deck EQ &mdash; a desktop-native player that
-          stays smooth on stage and keeps every mix in the room with your audience.
-        </p>
-        <div class="product-actions">
-          <a class="button primary" href="https://resonance.iamfatness.us/">Explore Resonance</a>
-        </div>
-      </article>
+    <section class="seg" aria-labelledby="obs-title">
+      <span class="seg-no">03</span>
+      <span class="status filled">Shipping</span>
+      <div class="item">
+        <h3 id="obs-title"><a href="https://corevideo.io/core-plugin/">CoreVideo for OBS</a></h3>
+        <p>Free OBS plugin that brings Zoom participants into OBS Studio as sources.</p>
+      </div>
+      <img class="vt" src="/assets/img/obs-control-dock.webp" width="480" height="583" alt="The CoreVideo Zoom Control dock inside OBS Studio." loading="lazy">
+      <span class="fmt">OBS plugin &middot; free</span>
+      <span class="ver">0.1.55</span>
+    </section>
 
-      <article class="product-card">
-        <span class="product-tag">Transcription &middot; coming soon</span>
-        <h2>SwarmScribe</h2>
-        <p>
-          Transcription for recording archives and recorded calls. Archive
-          folders and calls forked from your phone platform over SIPREC are
-          shared out to follower machines &mdash; servers or ordinary PCs
-          &mdash; which return text, subtitles, and word-level timing, with
-          calls labelled by speaker role. It runs on hardware you choose, and
-          only recordings and calls your consent rules allow are ever
-          processed, with one web console to watch and run every deployment.
-          Currently in development.
-        </p>
-        <div class="product-actions">
-          <a class="button primary" href="https://swarmscribe.iamfatness.us/">See what's coming</a>
-        </div>
-      </article>
+    <div class="break" role="separator"><span>Break</span> Also from the studio</div>
+
+    <section class="seg" aria-labelledby="trustspan-title">
+      <span class="seg-no">04</span>
+      <span class="status outline">Release candidate</span>
+      <div class="item">
+        <h3 id="trustspan-title"><a href="https://trustspan.app/">Trustspan</a></h3>
+        <p>Trust observability for critical workflows: see what broke, who should respond, how to fix it, and whether the repair worked.</p>
+      </div>
+      <img class="vt" src="/assets/img/trustspan-dashboard.webp" width="720" height="450" alt="The Trustspan dashboard." loading="lazy">
+      <span class="fmt">Self-hosted service</span>
+      <span class="ver">2.0 RC 26</span>
+    </section>
+
+    <section class="seg" aria-labelledby="swarmscribe-title">
+      <span class="seg-no">05</span>
+      <span class="status dashed">In development</span>
+      <div class="item">
+        <h3 id="swarmscribe-title"><a href="https://swarmscribe.iamfatness.us/">SwarmScribe</a></h3>
+        <p>Transcription for recording archives and recorded calls, on hardware you choose. Not available yet.</p>
+      </div>
+      <img class="vt" src="/assets/img/swarmscribe-console.webp" width="720" height="439" alt="The SwarmScribe fleet console." loading="lazy">
+      <span class="fmt">Your servers or PCs</span>
+      <span class="ver">Not released</span>
+    </section>
+
+    <section class="seg" aria-labelledby="resonance-title">
+      <span class="seg-no">06</span>
+      <span class="status dashed">Prototype</span>
+      <div class="item">
+        <h3 id="resonance-title"><a href="https://resonance.iamfatness.us/">Resonance</a></h3>
+        <p>A DJ-style music player you can try in the browser: two YouTube decks, a crossfader, hot cues and mood-based EQ suggestions.</p>
+      </div>
+      <span class="vt empty">No VT</span>
+      <span class="fmt">Web</span>
+      <span class="ver">Prototype</span>
+    </section>
+
+    <section id="producer" class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title" class="notes-head">Producer&rsquo;s note</h2>
+      <div class="notes-body">
+        <p>iamfatness is one person: me, John Wallace. I design, build and support everything on this sheet, and I answer my own email.</p>
+        <p>Questions, a bug, or a show you want to run on CoreVideo Pro? Write to me.</p>
+        <a class="mail" href="mailto:wallace.john.w@gmail.com">wallace.john.w@gmail.com</a>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <span>&copy; <span id="year">2026</span> iamfatness &mdash; independent tools for live production and music. Not affiliated with Zoom Video Communications, Inc. or YouTube / Google LLC.</span>
+  <footer class="sheet-foot">
+    <p>&copy; <span id="year">2026</span> John Wallace &middot; iamfatness &middot; Page 1 of 1</p>
+    <p>Zoom is a trademark of Zoom Video Communications, Inc. Resonance plays YouTube videos. iamfatness is not affiliated with Zoom, YouTube or Google LLC.</p>
   </footer>
-
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
