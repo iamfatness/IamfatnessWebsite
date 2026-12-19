@@ -23,9 +23,14 @@ deployment pattern already used by `corevideo.iamfatness.us` and
 public/            Static site (served by the Worker's ASSETS binding)
   index.html       Landing page
   404.html         Custom not-found page
-  assets/site.css  Brand styling (dark cyan/blue, matches CoreVideo)
+  assets/site.css  CoreVideo-family styling (corevideo.io tokens; self-hosted Space Grotesk + IBM Plex Mono)
+  assets/site.js   Footer year (CSP allows only same-origin scripts)
+  assets/img/      Real product screenshots + og.png share image
+  favicon.svg      iamfatness mark (sibling of the CoreVideo mark)
   CNAME            iamfatness.us
-site-worker.js     Worker: static assets + security headers + trailing slash + 404
+site-worker.js     Worker: static assets + security headers + product-path redirects (/pro, /edge, ...) + trailing slash + 404
+og-source.html     Source for public/assets/img/og.png (headless-Chrome screenshot at 1200x630 while serving public/; not deployed)
+PRODUCT.md / DESIGN.md   Product truth and the design system (Impeccable)
 wrangler.jsonc     Worker config + routes for iamfatness.us and www.iamfatness.us
 sites/swarmscribe/ Second Worker (`swarmscribe-website`) for swarmscribe.iamfatness.us
   public/          Its static page, CSS and logo files (logo.svg, logo-lockup.svg, favicon.svg, og.png)

@@ -1,0 +1,9 @@
+# Security headers for assets served without running site-worker.js (CSS,
+# images, fonts, scripts). HTML gets a stricter nonce CSP from the worker,
+# which overrides these. Keep in step with BASE_HEADERS / ASSET_POLICY there.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'

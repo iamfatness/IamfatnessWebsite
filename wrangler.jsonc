@@ -17,6 +17,9 @@
   ],
   "assets": {
     "binding": "ASSETS",
-    "directory": "./public"
+    "directory": "./public",
+    // The homepage runs through the worker so it gets a per-request CSP nonce
+    // (see site-worker.js); other assets are served directly with public/_headers.
+    "run_worker_first": ["/"]
   }
 }
