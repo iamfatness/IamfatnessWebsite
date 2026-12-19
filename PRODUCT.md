@@ -54,7 +54,7 @@ Terminology: "CoreVideo Pro" and "CoreVideo for OBS" (match corevideo.io). Pro s
 
 ## Evidence on Hand
 
-- Real CoreVideo Pro screenshot: `D:\dev\cvp-pack-looks\artifacts\alpha-evidence\soak-03-take-settled.png` (John on Program; placeholder preview gradients). A cleaner real show capture would be better; none exists yet.
+- Real CoreVideo Pro screenshot from a live show (owner-supplied 2026-12-19): Studio page with named Zoom guest tile walls on Preview/Program and a producer question on air. Used as the homepage hero (`public/assets/img/corevideo-pro-show.webp`).
 - Real Trustspan product shot: `D:\dev\Trustspan\site\product-dashboard.webp`.
 - Real SwarmScribe fleet console: `sites/swarmscribe/public/assets/console-fleet.png`.
 - No Resonance or Edge screenshot on hand.
